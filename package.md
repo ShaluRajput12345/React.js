@@ -1,0 +1,1 @@
+npm i @reduxjs/toolkit react-redux appwrite @tinymce/tinymce-react react-router-dom html-react-parser react-hook-form
